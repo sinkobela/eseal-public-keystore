@@ -5,7 +5,7 @@ When sealed eCMRs are exchanged between different instances, they must first be 
 Individual public keys are stored in this repository within in the truststore for testing the eCMR service.
 
 ### Setup
-The `raunhofer-test-truststore.jks` file must be specified as a fully qualified URI for the variable `ecmr.seal.verify.truststore.url:`. This then looks like this:
+The `Fraunhofer-test-truststore.jks` file must be specified as a fully qualified URI for the variable `ecmr.seal.verify.truststore.url:`. This then looks like this:
 
 `ecmr.seal.verify.truststore.url: https://git.openlogisticsfoundation.org/wg-electronictransportdocuments/ecmr/eseal-public-keystore/-/raw/main/fraunhofer-test-truststore.jks`
 
